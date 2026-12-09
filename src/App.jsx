@@ -12,7 +12,7 @@ const projects = [
     stack: 'Python · Groq API · Pydantic',
     title: 'AI Resume Parser & Candidate Ranking System',
     description: 'LLM-powered extraction from PDF/DOCX resumes, validated JSON output, skill-gap analysis, and job-based candidate ranking.',
-    image: '/ai-resume-parser.png',
+    image: `${import.meta.env.BASE_URL}ai-resume-parser.png`,
     imageAlt: 'AI resume parser dashboard preview',
     links: [{ label: 'GitHub', href: 'https://github.com/kalash123e-cmd/AI-Resume-Parser' }],
   },
@@ -20,7 +20,7 @@ const projects = [
     stack: 'HTML · CSS · JavaScript',
     title: 'DSA Problem Tracker',
     description: 'Log solved problems, filter by topic and difficulty, and keep progress saved locally in the browser.',
-    image: '/dsa-tracker.png',
+    image: `${import.meta.env.BASE_URL}dsa-tracker.png`,
     imageAlt: 'DSA problem tracker dashboard preview',
     links: [
       { label: 'GitHub', href: 'https://github.com/kalash123e-cmd/DSA-Problem-Tracker' },
@@ -31,7 +31,7 @@ const projects = [
     stack: 'HTML · CSS · JavaScript',
     title: 'Personal Portfolio Website',
     description: 'A responsive, mobile-first portfolio with smooth navigation, deployed on GitHub Pages.',
-    image: '/portfolio-preview.png',
+    image: `${import.meta.env.BASE_URL}portfolio-preview.png`,
     imageAlt: 'Personal portfolio website preview',
     links: [
       { label: 'GitHub', href: 'https://github.com/kalash123e-cmd/portfolio' },
@@ -183,7 +183,7 @@ function App() {
           </div>
           <div className="hero-portrait reveal">
             <div className="geometry geometry-large" aria-hidden="true"><span /></div>
-            <img src="/profile-transparent.png" alt="Kalash Hayaran" />
+            <img src={`${import.meta.env.BASE_URL}profile-transparent.png`} alt="Kalash Hayaran" />
             <div className="dot-pattern" aria-hidden="true" />
             <div className="availability"><span />Open to AI / SDE internships</div>
           </div>
@@ -294,7 +294,7 @@ function App() {
               <a href="tel:+916265205125">+91 6265205125</a>
             </div>
           </div>
-          <a className="outline-button resume-button reveal" href="/resume.pdf" download="Kalash-Hayaran-Resume.pdf">Download resume ↓</a>
+          <a className="outline-button resume-button reveal" href={`${import.meta.env.BASE_URL}resume.pdf`} download="Kalash-Hayaran-Resume.pdf">Download resume ↓</a>
         </section>
       </main>
 
